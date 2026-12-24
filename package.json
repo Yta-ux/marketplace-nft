@@ -22,7 +22,7 @@
     "@mswjs/socket.io-binding": "^0.2.0",
     "@tanstack/react-query": "^5.104.0",
     "@tanstack/react-router": "^1.170.41",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "big.js": "^7.0.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.4.0",
